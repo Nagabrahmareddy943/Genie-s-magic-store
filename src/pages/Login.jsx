@@ -227,12 +227,12 @@ function Login() {
                 </div>
 
 
-                <button
-                  type="button"
-                  className="w-full rounded-2xl border border-white/15 bg-white/[0.07] py-4 text-sm font-medium text-white/75 transition hover:bg-white/15 hover:text-white"
-                >
-                  Create your account
-                </button>
+                <Link
+  to="/register"
+  className="block w-full rounded-2xl border border-white/15 bg-white/[0.07] py-4 text-center text-sm font-medium text-white/75 transition hover:bg-white/15 hover:text-white"
+>
+  Create your account
+</Link>
 
 
                 <p className="mt-7 text-center text-[11px] text-white/30">
